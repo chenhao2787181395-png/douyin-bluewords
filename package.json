@@ -1,0 +1,16 @@
+{
+  "name": "douyin-bluewords",
+  "version": "1.0.0",
+  "description": "抖音蓝词监控 - 记录抖音视频链接并追踪蓝词变化",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^5.1.0",
+    "node-cron": "^4.2.1",
+    "playwright": "^1.60.0"
+  }
+}

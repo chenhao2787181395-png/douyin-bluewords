@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: douyin-bluewords
+    runtime: node
+    buildCommand: npm install && npx playwright install chromium && npx playwright install-deps chromium
+    startCommand: node server.js
+    envVars:
+      - key: CHECK_INTERVAL
+        value: "2"
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1
